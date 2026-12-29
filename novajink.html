@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NovaJink • Android playtest</title>
+<meta name="description" content="Read enemy fire, dodge across seven lanes and build your deck in NovaJink. Join the Android closed test.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050c21;color:#edfaff;font:17px/1.55 system-ui,Arial,sans-serif}
+main{width:min(100%,760px);margin:auto;padding:0 5% 3rem}img{width:100%;display:block}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;flex-wrap:wrap}
+header{color:#ffcd72;font:bold 14px monospace;letter-spacing:.08em}h1{font-size:clamp(1.8rem,6vw,2.55rem);line-height:1.24;margin:1.2rem 0 .75rem}
+p{color:#c0cee7;margin:.6rem 0 1.2rem}a{color:#69edf8;text-underline-offset:4px}ol{padding:0;list-style:none;display:grid;gap:.7rem}
+li a{display:block;padding:14px 18px;border:1px solid #58dae9;background:#102544;text-decoration:none;font-weight:bold}
+li:first-child a{background:#64ebf6;color:#07152c}a:focus-visible,a:hover{outline:3px solid #ffd675;outline-offset:3px}
+footer{border-top:1px solid #324364;font-size:.92rem}small{color:#aebfd5}html[dir=rtl] header{letter-spacing:0}
+</style>
+<main>
+<header><span>ANDROID / CLOSED TEST</span><a href="#ar" id="switch" lang="ar">العربية</a></header>
+<img src="novajink.png" alt="NovaJink">
+<section lang="en">
+<h1>A rocket is headed your way.</h1>
+<p>Slide one lane over, shoot it down or hack it and send it back. Build a deck and pick three crewmates for turn-based battles in space.</p>
+<strong>Join the Android test</strong>
+<p>Email us from your Google Play address to request access. Wait for confirmation before step 2. Use the same account on your phone.</p>
+<ol><li><a href="mailto:a52.alwi@gmail.com?subject=NovaJink%20Android%20test">1 &nbsp; Request a test invitation ↗</a></li>
+<li><a href="https://play.google.com/apps/testing/com.novajink.game">2 &nbsp; Become a tester on Google Play ↗</a></li></ol>
+<p>Install from the link Google Play shows after you opt in. Please stay enrolled for at least 14 days and try a few flights. Could you predict the first enemy shot? Tell us where you got stuck.</p>
+<p><a href="mailto:a52.alwi@gmail.com?subject=NovaJink%20playtest">Send feedback</a></p>
+<small>Game in English. Play as a guest. The first sector and daily challenge are free. Optional purchases can cost real money. No purchase is needed to test.</small>
+</section>
+<section hidden lang="ar" dir="rtl">
+<h1>صاروخ متجه لسفينتك. وش خطتك؟</h1>
+<p>غيّر المسار، دمّر الصاروخ أو اخترقه ورجّعه للعدو. جهّز أوراقك واختر ثلاثة من أفراد الطاقم لمعارك فضائية بالأدوار.</p>
+<strong>انضم لاختبار أندرويد المغلق</strong>
+<p>راسلنا من بريد حسابك في متجر Google Play لطلب دعوة. انتظر تأكيد إتاحة الاختبار قبل الخطوة الثانية، واستخدم نفس الحساب في جوالك.</p>
+<ol><li><a href="mailto:a52.alwi@gmail.com?subject=NovaJink%20Android%20test">١ &nbsp; اطلب دعوة للاختبار ↗</a></li>
+<li><a href="https://play.google.com/apps/testing/com.novajink.game">٢ &nbsp; أكّد مشاركتك في Google Play ↗</a></li></ol>
+<p>بعد تأكيد المشاركة، ثبّت اللعبة من الرابط اللي يظهر لك في المتجر. نتمنى تبقى مشترك ١٤ يوم على الأقل وتجرّب أكثر من رحلة. هل عرفت وين بتضرب أول طلقة للعدو؟ قل لنا وين واجهت صعوبة.</p>
+<p><a href="mailto:a52.alwi@gmail.com?subject=NovaJink%20playtest">أرسل ملاحظاتك</a></p>
+<small>اللعبة بالإنجليزية. تقدر تلعب كضيف. القطاع الأول والتحدي اليومي مجانيان. المشتريات اختيارية وقد تخصم مبالغ حقيقية. ما تحتاج تشتري أي شيء للاختبار.</small>
+</section>
+<footer><a href="NovaJink-Privacy-Policy.html">Privacy · الخصوصية</a><span>NovaJink</span></footer>
+</main>
+<script>
+function language(){
+const ar=location.hash==='#ar'||(!location.hash&&navigator.language.startsWith('ar'));
+document.documentElement.lang=ar?'ar':'en';
+document.documentElement.dir=ar?'rtl':'ltr';
+document.querySelectorAll('section').forEach(s=>s.hidden=s.lang!==document.documentElement.lang);
+const link=document.getElementById('switch');
+link.textContent=ar?'English':'العربية';link.href=ar?'#en':'#ar';link.lang=ar?'en':'ar';
+document.querySelector('header span').textContent=ar?'أندرويد / اختبار مغلق':'ANDROID / CLOSED TEST';
+}
+language();addEventListener('hashchange',language);
+</script>
+</html>
